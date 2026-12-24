@@ -1,8 +1,10 @@
-# when2meet-mcp
+<h1 align="center">when2meet-mcp</h1>
 
-MCP server that reads and fills [when2meet](https://www.when2meet.com/) scheduling polls over plain HTTP — no browser automation, no OAuth.
+<p align="center">Your agent fills in the scheduling poll for you.</p>
 
-Built for use with Cursor, Claude Desktop, or any MCP client. Pair it with a calendar MCP to auto-mark your availability from Google Calendar, Outlook, or a weekly class schedule.
+<img src=".github/images/banner.png" width="100%" alt="when2meet-mcp">
+
+An MCP server that reads and fills [when2meet](https://www.when2meet.com/) polls over plain HTTP: no browser automation, no OAuth. Works with Cursor, Claude Desktop or any MCP client, and pairs well with a calendar MCP.
 
 ## What it does
 
