@@ -1,8 +1,10 @@
-<h1 align="center">when2meet-mcp</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="when2meet-mcp: your agent fills in the scheduling poll for you">
+</picture>
 
 <p align="center">Your agent fills in the scheduling poll for you.</p>
-
-<img src=".github/images/banner.png" width="100%" alt="when2meet-mcp">
 
 An MCP server that reads and fills [when2meet](https://www.when2meet.com/) polls over plain HTTP: no browser automation, no OAuth. Works with Cursor, Claude Desktop or any MCP client, and pairs well with a calendar MCP.
 
